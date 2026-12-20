@@ -6,7 +6,7 @@
     "longitude": 12.7794,
     "region": "Brandenburg"
   },
-  "generatedAt": "19.12.2026, 11:57",
+  "generatedAt": "20.12.2026, 12:02",
   "days": [
     {
       "date": "2022-06-27",
@@ -17925,7 +17925,7 @@
       "precipitationProbability": null,
       "kind": "measured",
       "source": "archive",
-      "fetchedAt": "2026-12-19T10:57:11.771Z"
+      "fetchedAt": "2026-12-20T11:02:34.778Z"
     },
     {
       "date": "2026-12-12",
@@ -17936,7 +17936,7 @@
       "precipitationProbability": null,
       "kind": "measured",
       "source": "archive",
-      "fetchedAt": "2026-12-19T10:57:11.771Z"
+      "fetchedAt": "2026-12-20T11:02:34.778Z"
     },
     {
       "date": "2026-12-13",
@@ -17947,18 +17947,18 @@
       "precipitationProbability": null,
       "kind": "measured",
       "source": "archive",
-      "fetchedAt": "2026-12-19T10:57:11.771Z"
+      "fetchedAt": "2026-12-20T11:02:34.778Z"
     },
     {
       "date": "2026-12-14",
-      "tempMax": 3.9,
-      "tempMin": -0.4,
-      "precipitation": 3.4,
-      "weatherCode": 71,
-      "precipitationProbability": 100,
+      "tempMax": 3.7,
+      "tempMin": -0.7,
+      "precipitation": 6.3,
+      "weatherCode": 73,
+      "precipitationProbability": null,
       "kind": "measured",
-      "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "source": "archive",
+      "fetchedAt": "2026-12-20T11:02:34.778Z"
     },
     {
       "date": "2026-12-15",
@@ -17969,7 +17969,7 @@
       "precipitationProbability": 100,
       "kind": "measured",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-16",
@@ -17980,7 +17980,7 @@
       "precipitationProbability": 0,
       "kind": "measured",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-17",
@@ -17991,7 +17991,7 @@
       "precipitationProbability": 0,
       "kind": "measured",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-18",
@@ -18002,183 +18002,194 @@
       "precipitationProbability": 3,
       "kind": "measured",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-19",
-      "tempMax": 7.1,
+      "tempMax": 7.5,
       "tempMin": 2.8,
-      "precipitation": 0.2,
-      "weatherCode": 80,
+      "precipitation": 0,
+      "weatherCode": 3,
       "precipitationProbability": 80,
-      "kind": "forecast",
+      "kind": "measured",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-20",
-      "tempMax": 6.3,
-      "tempMin": 3.4,
-      "precipitation": 7.68,
-      "weatherCode": 80,
-      "precipitationProbability": 93,
+      "tempMax": 5.4,
+      "tempMin": 2.7,
+      "precipitation": 0.4,
+      "weatherCode": 61,
+      "precipitationProbability": 88,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-21",
-      "tempMax": 4.9,
-      "tempMin": 0.6,
+      "tempMax": 6.3,
+      "tempMin": 1.5,
       "precipitation": 0,
       "weatherCode": 45,
-      "precipitationProbability": 8,
+      "precipitationProbability": 13,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-22",
-      "tempMax": 3.4,
-      "tempMin": 0.9,
+      "tempMax": 3.9,
+      "tempMin": 1,
       "precipitation": 0,
       "weatherCode": 45,
-      "precipitationProbability": 3,
+      "precipitationProbability": 5,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-23",
-      "tempMax": 4.4,
-      "tempMin": 1.3,
-      "precipitation": 0,
-      "weatherCode": 45,
-      "precipitationProbability": 8,
+      "tempMax": 5.9,
+      "tempMin": 1,
+      "precipitation": 1.1,
+      "weatherCode": 61,
+      "precipitationProbability": 21,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-24",
-      "tempMax": 5.8,
-      "tempMin": 2.2,
-      "precipitation": 0,
-      "weatherCode": 3,
-      "precipitationProbability": 23,
+      "tempMax": 9.5,
+      "tempMin": 5.1,
+      "precipitation": 7.2,
+      "weatherCode": 61,
+      "precipitationProbability": 41,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-25",
-      "tempMax": 6.2,
-      "tempMin": 1.4,
-      "precipitation": 0,
-      "weatherCode": 3,
-      "precipitationProbability": 19,
+      "tempMax": 12.4,
+      "tempMin": 8,
+      "precipitation": 7.25,
+      "weatherCode": 61,
+      "precipitationProbability": 34,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-26",
-      "tempMax": 11.8,
-      "tempMin": 1.3,
-      "precipitation": 2.35,
-      "weatherCode": 51,
-      "precipitationProbability": 10,
+      "tempMax": 14.3,
+      "tempMin": 11.5,
+      "precipitation": 0,
+      "weatherCode": 3,
+      "precipitationProbability": 22,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-27",
-      "tempMax": 9.2,
-      "tempMin": 4.6,
-      "precipitation": 1.6,
-      "weatherCode": 51,
-      "precipitationProbability": 28,
+      "tempMax": 11.5,
+      "tempMin": 4.8,
+      "precipitation": 11.7,
+      "weatherCode": 61,
+      "precipitationProbability": 36,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-28",
-      "tempMax": 8.1,
-      "tempMin": 5.9,
-      "precipitation": 2.4,
+      "tempMax": 8,
+      "tempMin": 6.1,
+      "precipitation": 13.2,
+      "weatherCode": 53,
+      "precipitationProbability": 38,
+      "kind": "forecast",
+      "source": "forecast_api",
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
+    },
+    {
+      "date": "2026-12-29",
+      "tempMax": 9.1,
+      "tempMin": 7,
+      "precipitation": 5.6,
+      "weatherCode": 53,
+      "precipitationProbability": 53,
+      "kind": "forecast",
+      "source": "forecast_api",
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
+    },
+    {
+      "date": "2026-12-30",
+      "tempMax": 9.2,
+      "tempMin": 6.2,
+      "precipitation": 1,
       "weatherCode": 51,
       "precipitationProbability": 33,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
-    },
-    {
-      "date": "2026-12-29",
-      "tempMax": 7.6,
-      "tempMin": 4,
-      "precipitation": 8.8,
-      "weatherCode": 85,
-      "precipitationProbability": 36,
-      "kind": "forecast",
-      "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
-    },
-    {
-      "date": "2026-12-30",
-      "tempMax": 6.1,
-      "tempMin": 1.3,
-      "precipitation": 3.8,
-      "weatherCode": 85,
-      "precipitationProbability": 30,
-      "kind": "forecast",
-      "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2026-12-31",
-      "tempMax": 3.7,
-      "tempMin": -1.1,
-      "precipitation": 1,
-      "weatherCode": 85,
-      "precipitationProbability": 25,
+      "tempMax": 7.8,
+      "tempMin": 5.1,
+      "precipitation": 4,
+      "weatherCode": 53,
+      "precipitationProbability": 27,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
       "date": "2027-01-01",
-      "tempMax": 2.3,
-      "tempMin": -1.4,
+      "tempMax": 6.8,
+      "tempMin": 1.3,
+      "precipitation": 3.2,
+      "weatherCode": 53,
+      "precipitationProbability": 27,
+      "kind": "forecast",
+      "source": "forecast_api",
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
+    },
+    {
+      "date": "2027-01-02",
+      "tempMax": 3.6,
+      "tempMin": 0.4,
+      "precipitation": 0,
+      "weatherCode": 45,
+      "precipitationProbability": 22,
+      "kind": "forecast",
+      "source": "forecast_api",
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
+    },
+    {
+      "date": "2027-01-03",
+      "tempMax": 3.2,
+      "tempMin": -0.3,
       "precipitation": 0,
       "weatherCode": 3,
       "precipitationProbability": 29,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     },
     {
-      "date": "2027-01-02",
-      "tempMax": 5.8,
-      "tempMin": -1.4,
-      "precipitation": 6,
-      "weatherCode": 85,
+      "date": "2027-01-04",
+      "tempMax": 3.9,
+      "tempMin": -0.2,
+      "precipitation": 0,
+      "weatherCode": 3,
       "precipitationProbability": null,
       "kind": "forecast",
       "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
-    },
-    {
-      "date": "2027-01-03",
-      "tempMax": 9.2,
-      "tempMin": 6.3,
-      "precipitation": 0.3,
-      "weatherCode": 51,
-      "precipitationProbability": null,
-      "kind": "forecast",
-      "source": "forecast_api",
-      "fetchedAt": "2026-12-19T10:57:11.983Z"
+      "fetchedAt": "2026-12-20T11:02:35.062Z"
     }
   ]
 }
